@@ -13873,11 +13873,11 @@
     },
     "make-ls": {
       "name": "make-ls",
-      "purl": "pkg:github/Jlesster/make-ls@<full-commit-sha-or-branch>",
+      "purl": "pkg:github/Jlesster/make-ls@main",
       "type": "github",
       "version": "<short-sha>",
       "source": {
-        "id": "pkg:github/Jlesster/make-ls@<full-commit-sha-or-branch>",
+        "id": "pkg:github/Jlesster/make-ls@main",
         "build": {
           "requires": [
             "go"
