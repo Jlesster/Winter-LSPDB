@@ -4424,7 +4424,7 @@
         [".git"]
       ],
       "package": "make-ls"
-    }
+    },
     "markdown_oxide" : {
       "cmd" : [
         "markdown-oxide"
@@ -13874,7 +13874,7 @@
       "languages": ["make"],
       "homepage": "https://github.com/owenrumney/make-ls",
       "server": "make_ls"
-    }
+    },
     "m68k-lsp-server" : {
       "name" : "m68k-lsp-server",
       "purl" : "pkg:npm/m68k-lsp-server@0.18.0",
