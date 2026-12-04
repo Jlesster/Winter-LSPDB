@@ -6000,10 +6000,27 @@
       ],
       "root_markers": [
         [
+          "shell.qml",
           ".git"
         ]
       ],
       "package": "qmlls"
+    },
+    "qml-language-server": {
+      "cmd": [
+        "qml-language-server"
+      ],
+      "filetypes": [
+        "qml",
+        "qmljs"
+      ],
+      "root_markers": [
+        [
+          "shell.qml",
+          ".git"
+        ]
+      ],
+      "package": "qml-language-server"
     },
     "quick_lint_js": {
       "cmd": [
@@ -15661,6 +15678,46 @@
       ],
       "homepage": "https://doc-snapshots.qt.io/qt6-dev/qtqml-tooling-qmlls.html",
       "server": "qmlls"
+    },
+    "qml-language-server": {
+      "name": "qml-language-server",
+      "purl": "pkg:github/cushycush/qml-language-server@1.7.0",
+      "type": "github",
+      "version": "1.7.0",
+      "source": {
+        "id": "pkg:github/cushycush/qml-language-server@1.7.0",
+        "asset": [
+          {
+            "target": [
+              "darwin-x64",
+              "darwin-arm64"
+            ],
+            "file": "qml-language-server-{{version}}.zip",
+            "bin": "qml-language-server"
+          },
+          {
+            "target": [
+              "linux-amd64",
+              "linux-arm64"
+            ],
+            "file": "qml-language-server-linux-{{version}}.zip",
+            "bin": "qml-language-server"
+          },
+          {
+            "target": "windowns-amd64",
+            "file": "qml-language-server-windows-{{version}}.zip",
+            "bin": "qml-language-server.exe"
+          }
+        ]
+      },
+      "bin": {
+        "qml-language-server": "{{source.asset.bin}}"
+      },
+      "languages": [
+        "QML"
+      ],
+      "homepage": "https://github.com/cushycush/qml-language-server",
+      "server": "qml-language-server"
     },
     "quick-lint-js": {
       "name": "quick-lint-js",

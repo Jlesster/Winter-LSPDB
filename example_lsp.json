@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "meta": {
+    "generated": 0,
+    "note": "Example only. Copy entries into lspdb.json and update versions/URLs."
+  },
+  "servers": {
+    "make_ls": {
+      "cmd": [
+        "make-ls"
+      ],
+      "filetypes": [
+        "make"
+      ],
+      "root_markers": [
+        [
+          "Makefile",
+          "makefile",
+          "GNUmakefile"
+        ],
+        [
+          ".git"
+        ]
+      ],
+      "package": "make-ls"
+    },
+    "gopls": {
+      "cmd": [
+        "gopls"
+      ],
+      "filetypes": [
+        "go",
+        "gomod",
+        "gowork",
+        "gotmpl"
+      ],
+      "root_markers": [
+        [
+          "go.work"
+        ],
+        [
+          "go.mod"
+        ],
+        [
+          ".git"
+        ]
+      ],
+      "settings": {
+        "gopls": {
+          "semanticTokens": true
+        }
+      },
+      "package": "gopls"
+    },
+    "my_manual_ls": {
+      "cmd": [
+        "my-manual-ls",
+        "--stdio"
+      ],
+      "filetypes": [
+        "my-lang"
+      ],
+      "root_markers": [
+        [
+          "myproject.json"
+        ],
+        [
+          ".git"
+        ]
+      ],
+      "workspace_required": true
+    }
+  },
+  "packages": {
+    "make-ls": {
+      "name": "make-ls",
+      "purl": "pkg:github/Jlesster/make-ls@v0.1.27-fork.1",
+      "type": "github",
+      "version": "v0.1.27-fork.1",
+      "source": {
+        "id": "pkg:github/Jlesster/make-ls@v0.1.27-fork.1",
+        "asset": [
+          {
+            "target": "linux_x64",
+            "file": "make-ls_linux_amd64.tar.gz"
+          },
+          {
+            "target": "darwin_arm64",
+            "file": "make-ls_darwin_arm64.tar.gz"
+          }
+        ]
+      },
+      "bin": {
+        "make-ls": "make-ls"
+      },
+      "languages": [
+        "make"
+      ],
+      "homepage": "https://github.com/Jlesster/make-ls",
+      "server": "make_ls"
+    },
+    "gopls": {
+      "name": "gopls",
+      "purl": "pkg:golang/golang.org/x/tools/gopls@v0.24.0",
+      "type": "golang",
+      "version": "v0.24.0",
+      "source": {
+        "id": "pkg:golang/golang.org/x/tools/gopls@v0.24.0"
+      },
+      "bin": {
+        "gopls": "golang:gopls"
+      },
+      "languages": [
+        "Go"
+      ],
+      "homepage": "https://pkg.go.dev/golang.org/x/tools/gopls",
+      "server": "gopls"
+    }
+  }
+}
