@@ -15681,32 +15681,42 @@
     },
     "qml-language-server": {
       "name": "qml-language-server",
-      "purl": "pkg:github/cushycush/qml-language-server@1.7.0",
+      "purl": "pkg:github/cushycush/qml-language-server@v1.7.0",
       "type": "github",
-      "version": "1.7.0",
+      "version": "v1.7.0",
       "source": {
-        "id": "pkg:github/cushycush/qml-language-server@1.7.0",
+        "id": "pkg:github/cushycush/qml-language-server@v1.7.0",
         "asset": [
           {
-            "target": [
-              "darwin-x64",
-              "darwin-arm64"
-            ],
-            "file": "qml-language-server-{{version}}.zip",
-            "bin": "qml-language-server"
+            "target": "darwin_x64",
+            "file": "qml-language-server-{{version}}-darwin-amd64.zip",
+            "bin": "qml-language-server-{{version}}-darwin-amd64"
+          },
+          {
+            "target": "darwin_arm64",
+            "file": "qml-language-server-{{version}}-darwin-arm64.zip",
+            "bin": "qml-language-server-{{version}}-darwin-arm64"
           },
           {
             "target": [
-              "linux-amd64",
-              "linux-arm64"
+              "linux_x64_gnu",
+              "linux_x64"
             ],
-            "file": "qml-language-server-linux-{{version}}.zip",
-            "bin": "qml-language-server"
+            "file": "qml-language-server-{{version}}-linux-amd64.zip",
+            "bin": "qml-language-server-{{version}}-linux-amd64"
           },
           {
-            "target": "windowns-amd64",
-            "file": "qml-language-server-windows-{{version}}.zip",
-            "bin": "qml-language-server.exe"
+            "target": [
+              "linux_arm64_gnu",
+              "linux_arm64"
+            ],
+            "file": "qml-language-server-{{version}}-linux-arm64.zip",
+            "bin": "qml-language-server-{{version}}-linux-arm64"
+          },
+          {
+            "target": "win_x64",
+            "file": "qml-language-server-{{version}}-windows-amd64.zip",
+            "bin": "qml-language-server-{{version}}-windows-amd64.exe"
           }
         ]
       },
