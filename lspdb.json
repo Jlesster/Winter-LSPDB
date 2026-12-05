@@ -7,6 +7,7 @@
   },
   "servers": {
     "ada_ls": {
+      "package": "ada-language-server",
       "cmd": [
         "ada_language_server"
       ],
@@ -1262,6 +1263,7 @@
       "package": "codebook"
     },
     "coffeesense": {
+      "package": "coffeesense-language-server",
       "cmd": [
         "coffeesense-language-server",
         "--stdio"
@@ -1761,6 +1763,7 @@
       "package": "dbt"
     },
     "dcmls": {
+      "package": "dcm",
       "cmd": [
         "dcm",
         "start-server",
@@ -3982,6 +3985,7 @@
       ]
     },
     "kmp_lsp": {
+      "package": "kmp-lsp",
       "cmd": [
         "kmp-lsp"
       ],
@@ -4134,6 +4138,7 @@
       "package": "laravel_lsp"
     },
     "lean3ls": {
+      "package": "lean-language-server",
       "cmd": [
         "lean-language-server",
         "--stdio",
@@ -4401,6 +4406,7 @@
       "package": "lwc-language-server"
     },
     "m68k": {
+      "package": "m68k-lsp-server",
       "cmd": [
         "m68k-lsp-server",
         "--stdio"
@@ -5186,6 +5192,7 @@
       "package": "opencl-language-server"
     },
     "openscad_ls": {
+      "package": "openscad-language-server",
       "cmd": [
         "openscad-language-server"
       ],
@@ -5550,6 +5557,7 @@
       "package": "pico8-ls"
     },
     "pkl": {
+      "package": "pkl-language-server",
       "cmd": [
         "pkl-lsp"
       ],
@@ -5738,6 +5746,7 @@
       "package": "psalm"
     },
     "pug": {
+      "package": "pug-language-server",
       "cmd": [
         "pug-lsp"
       ],
@@ -7605,6 +7614,7 @@
       "package": "symfony-lsp"
     },
     "syntax_tree": {
+      "package": "stree",
       "cmd": [
         "stree",
         "lsp"
@@ -7650,6 +7660,7 @@
       "package": "systemd-lsp"
     },
     "tabby_ml": {
+      "package": "tabby-agent",
       "cmd": [
         "tabby-agent",
         "--lsp",
@@ -8906,6 +8917,7 @@
       "package": "wasm-language-tools"
     },
     "wc_language_server": {
+      "package": "wc-language-server",
       "cmd": [
         "wc-language-server",
         "--stdio"
@@ -9033,6 +9045,7 @@
       ]
     },
     "yls": {
+      "package": "yls-yara",
       "cmd": [
         "yls",
         "-vv"
