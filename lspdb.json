@@ -1508,7 +1508,8 @@
     },
     "cssls": {
       "cmd": [
-        "vscode-css-language-server"
+        "vscode-css-language-server",
+        "--stdio"
       ],
       "filetypes": [
         "css",
@@ -3516,7 +3517,8 @@
     },
     "html": {
       "cmd": [
-        "vscode-html-language-server"
+        "vscode-html-language-server",
+        "--stdio"
       ],
       "filetypes": [
         "html"
