@@ -9355,11 +9355,11 @@
     },
     "angular-language-server": {
       "name": "angular-language-server",
-      "purl": "pkg:npm/%40angular/language-server@22.3.0",
+      "purl": "pkg:npm/%40angular/language-server@22.3.3",
       "type": "npm",
-      "version": "22.3.0",
+      "version": "22.3.3",
       "source": {
-        "id": "pkg:npm/%40angular/language-server@22.3.0",
+        "id": "pkg:npm/%40angular/language-server@22.3.3",
         "extra_packages": [
           "typescript@5.8.3"
         ]
@@ -9410,11 +9410,11 @@
     },
     "apex-language-server": {
       "name": "apex-language-server",
-      "purl": "pkg:github/forcedotcom/salesforcedx-vscode@v68.14.1",
+      "purl": "pkg:github/forcedotcom/salesforcedx-vscode@v68.22.0",
       "type": "github",
-      "version": "v68.14.1",
+      "version": "v68.22.0",
       "source": {
-        "id": "pkg:github/forcedotcom/salesforcedx-vscode@v68.14.1",
+        "id": "pkg:github/forcedotcom/salesforcedx-vscode@v68.22.0",
         "asset": {
           "file": "salesforcedx-vscode-apex-{{ version | strip_prefix \"v\" }}.vsix"
         }
@@ -9495,11 +9495,11 @@
     },
     "ast-grep": {
       "name": "ast-grep",
-      "purl": "pkg:github/ast-grep/ast-grep@0.51.3",
+      "purl": "pkg:github/ast-grep/ast-grep@0.51.4",
       "type": "github",
-      "version": "0.51.3",
+      "version": "0.51.4",
       "source": {
-        "id": "pkg:github/ast-grep/ast-grep@0.51.3",
+        "id": "pkg:github/ast-grep/ast-grep@0.51.4",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -9560,11 +9560,11 @@
     },
     "astro-language-server": {
       "name": "astro-language-server",
-      "purl": "pkg:npm/%40astrojs/language-server@2.17.3",
+      "purl": "pkg:npm/%40astrojs/language-server@2.17.4",
       "type": "npm",
-      "version": "2.17.3",
+      "version": "2.17.4",
       "source": {
-        "id": "pkg:npm/%40astrojs/language-server@2.17.3",
+        "id": "pkg:npm/%40astrojs/language-server@2.17.4",
         "extra_packages": [
           "typescript@6.0.3",
           "@astrojs/ts-plugin"
@@ -9581,11 +9581,11 @@
     },
     "autohotkey_lsp": {
       "name": "autohotkey_lsp",
-      "purl": "pkg:github/thqby/vscode-autohotkey2-lsp@v3.1.1",
+      "purl": "pkg:github/thqby/vscode-autohotkey2-lsp@v3.1.3",
       "type": "github",
-      "version": "v3.1.1",
+      "version": "v3.1.3",
       "source": {
-        "id": "pkg:github/thqby/vscode-autohotkey2-lsp@v3.1.1",
+        "id": "pkg:github/thqby/vscode-autohotkey2-lsp@v3.1.3",
         "asset": {
           "file": "vscode-autohotkey2-lsp-{{ version | strip_prefix \"v\" }}.vsix"
         }
@@ -9667,11 +9667,11 @@
     },
     "badness": {
       "name": "badness",
-      "purl": "pkg:github/jolars/badness@v0.31.0",
+      "purl": "pkg:github/jolars/badness@v1.0.0",
       "type": "github",
-      "version": "v0.31.0",
+      "version": "v1.0.0",
       "source": {
-        "id": "pkg:github/jolars/badness@v0.31.0",
+        "id": "pkg:github/jolars/badness@v1.0.0",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -9832,11 +9832,11 @@
     },
     "bicep-lsp": {
       "name": "bicep-lsp",
-      "purl": "pkg:github/Azure/bicep@v0.49.2",
+      "purl": "pkg:github/Azure/bicep@v0.50.24",
       "type": "github",
-      "version": "v0.49.2",
+      "version": "v0.50.24",
       "source": {
-        "id": "pkg:github/Azure/bicep@v0.49.2",
+        "id": "pkg:github/Azure/bicep@v0.50.24",
         "asset": {
           "file": "vscode-bicep.vsix"
         }
@@ -9852,11 +9852,11 @@
     },
     "biome": {
       "name": "biome",
-      "purl": "pkg:npm/@biomejs/biome@2.6.9",
+      "purl": "pkg:npm/@biomejs/biome@2.6.11",
       "type": "npm",
-      "version": "2.6.9",
+      "version": "2.6.11",
       "source": {
-        "id": "pkg:npm/@biomejs/biome@2.6.9"
+        "id": "pkg:npm/@biomejs/biome@2.6.11"
       },
       "bin": {
         "biome": "npm:biome"
@@ -9911,11 +9911,11 @@
     },
     "brighterscript": {
       "name": "brighterscript",
-      "purl": "pkg:npm/brighterscript@0.73.8",
+      "purl": "pkg:npm/brighterscript@0.73.10",
       "type": "npm",
-      "version": "0.73.8",
+      "version": "0.73.10",
       "source": {
-        "id": "pkg:npm/brighterscript@0.73.8"
+        "id": "pkg:npm/brighterscript@0.73.10"
       },
       "bin": {
         "bsc": "npm:bsc"
@@ -9949,11 +9949,11 @@
     },
     "buf": {
       "name": "buf",
-      "purl": "pkg:github/bufbuild/buf@v1.75.0",
+      "purl": "pkg:github/bufbuild/buf@v1.76.0",
       "type": "github",
-      "version": "v1.75.0",
+      "version": "v1.76.0",
       "source": {
-        "id": "pkg:github/bufbuild/buf@v1.75.0",
+        "id": "pkg:github/bufbuild/buf@v1.76.0",
         "asset": [
           {
             "target": "darwin_x64",
@@ -10108,11 +10108,11 @@
     },
     "circleci-yaml-language-server": {
       "name": "circleci-yaml-language-server",
-      "purl": "pkg:github/CircleCI-Public/circleci-yaml-language-server@0.55.1",
+      "purl": "pkg:github/CircleCI-Public/circleci-yaml-language-server@13.0.2",
       "type": "github",
-      "version": "0.55.1",
+      "version": "13.0.2",
       "source": {
-        "id": "pkg:github/CircleCI-Public/circleci-yaml-language-server@0.55.1",
+        "id": "pkg:github/CircleCI-Public/circleci-yaml-language-server@13.0.2",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -10182,11 +10182,11 @@
     },
     "clangd": {
       "name": "clangd",
-      "purl": "pkg:github/clangd/clangd@23.1.0",
+      "purl": "pkg:github/clangd/clangd@20260701",
       "type": "github",
-      "version": "23.1.0",
+      "version": "20260701",
       "source": {
-        "id": "pkg:github/clangd/clangd@23.1.0",
+        "id": "pkg:github/clangd/clangd@20260701",
         "asset": [
           {
             "target": [
@@ -10253,11 +10253,11 @@
     },
     "clice": {
       "name": "clice",
-      "purl": "pkg:github/clice-io/clice@v1.0.0",
+      "purl": "pkg:github/clice-io/clice@v1.3.2026121521",
       "type": "github",
-      "version": "v1.0.0",
+      "version": "v1.3.2026121521",
       "source": {
-        "id": "pkg:github/clice-io/clice@v1.0.0",
+        "id": "pkg:github/clice-io/clice@v1.3.2026121521",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -10370,11 +10370,11 @@
     },
     "cobol-language-support": {
       "name": "cobol-language-support",
-      "purl": "pkg:github/eclipse-che4z/che-che4z-lsp-for-cobol@2.5.2",
+      "purl": "pkg:github/eclipse-che4z/che-che4z-lsp-for-cobol@2.6.0",
       "type": "github",
-      "version": "2.5.2",
+      "version": "2.6.0",
       "source": {
-        "id": "pkg:github/eclipse-che4z/che-che4z-lsp-for-cobol@2.5.2",
+        "id": "pkg:github/eclipse-che4z/che-che4z-lsp-for-cobol@2.6.0",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -10478,11 +10478,11 @@
     },
     "codeql": {
       "name": "codeql",
-      "purl": "pkg:github/github/codeql-cli-binaries@v2.27.6",
+      "purl": "pkg:github/github/codeql-cli-binaries@v2.27.7",
       "type": "github",
-      "version": "v2.27.6",
+      "version": "v2.27.7",
       "source": {
-        "id": "pkg:github/github/codeql-cli-binaries@v2.27.6",
+        "id": "pkg:github/github/codeql-cli-binaries@v2.27.7",
         "asset": [
           {
             "target": [
@@ -10574,11 +10574,11 @@
     },
     "copilot-language-server": {
       "name": "copilot-language-server",
-      "purl": "pkg:npm/%40github/copilot-language-server@1.575.0",
+      "purl": "pkg:npm/%40github/copilot-language-server@1.580.4",
       "type": "npm",
-      "version": "1.575.0",
+      "version": "1.580.4",
       "source": {
-        "id": "pkg:npm/%40github/copilot-language-server@1.575.0"
+        "id": "pkg:npm/%40github/copilot-language-server@1.580.4"
       },
       "bin": {
         "copilot-language-server": "npm:copilot-language-server"
@@ -10682,11 +10682,11 @@
     },
     "csharp-language-server": {
       "name": "csharp-language-server",
-      "purl": "pkg:nuget/csharp-ls@0.24.0",
+      "purl": "pkg:nuget/csharp-ls@0.30.0",
       "type": "nuget",
-      "version": "0.24.0",
+      "version": "0.30.0",
       "source": {
-        "id": "pkg:nuget/csharp-ls@0.24.0"
+        "id": "pkg:nuget/csharp-ls@0.30.0"
       },
       "bin": {
         "csharp-ls": "nuget:csharp-ls"
@@ -10876,11 +10876,11 @@
     },
     "cue": {
       "name": "cue",
-      "purl": "pkg:golang/cuelang.org/go@v0.18.0#cmd/cue",
+      "purl": "pkg:golang/cuelang.org/go@v0.18.1#cmd/cue",
       "type": "golang",
-      "version": "v0.18.0",
+      "version": "v0.18.1",
       "source": {
-        "id": "pkg:golang/cuelang.org/go@v0.18.0#cmd/cue"
+        "id": "pkg:golang/cuelang.org/go@v0.18.1#cmd/cue"
       },
       "bin": {
         "cue": "golang:cue"
@@ -11034,11 +11034,11 @@
     },
     "deno": {
       "name": "deno",
-      "purl": "pkg:github/denoland/deno@v2.9.8",
+      "purl": "pkg:github/denoland/deno@v2.9.9",
       "type": "github",
-      "version": "v2.9.8",
+      "version": "v2.9.9",
       "source": {
-        "id": "pkg:github/denoland/deno@v2.9.8",
+        "id": "pkg:github/denoland/deno@v2.9.9",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -11079,11 +11079,11 @@
     },
     "devsense-php-ls": {
       "name": "devsense-php-ls",
-      "purl": "pkg:npm/devsense-php-ls@1.0.19567",
+      "purl": "pkg:npm/devsense-php-ls@1.0.19651",
       "type": "npm",
-      "version": "1.0.19567",
+      "version": "1.0.19651",
       "source": {
-        "id": "pkg:npm/devsense-php-ls@1.0.19567"
+        "id": "pkg:npm/devsense-php-ls@1.0.19651"
       },
       "bin": {
         "devsense-php-ls": "npm:devsense-php-ls"
@@ -11096,11 +11096,11 @@
     },
     "dexter": {
       "name": "dexter",
-      "purl": "pkg:github/remoteoss/dexter@v0.7.2",
+      "purl": "pkg:github/remoteoss/dexter@v0.8.1",
       "type": "github",
-      "version": "v0.7.2",
+      "version": "v0.8.1",
       "source": {
-        "id": "pkg:github/remoteoss/dexter@v0.7.2",
+        "id": "pkg:github/remoteoss/dexter@v0.8.1",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -11130,11 +11130,11 @@
     },
     "dhall-lsp": {
       "name": "dhall-lsp",
-      "purl": "pkg:github/dhall-lang/dhall-haskell@1.42.2",
+      "purl": "pkg:github/dhall-lang/dhall-haskell@1.42.3",
       "type": "github",
-      "version": "1.42.2",
+      "version": "1.42.3",
       "source": {
-        "id": "pkg:github/dhall-lang/dhall-haskell@1.42.2",
+        "id": "pkg:github/dhall-lang/dhall-haskell@1.42.3",
         "asset": [
           {
             "target": [
@@ -11352,11 +11352,11 @@
     },
     "dprint": {
       "name": "dprint",
-      "purl": "pkg:github/dprint/dprint@0.66.0",
+      "purl": "pkg:github/dprint/dprint@0.67.1",
       "type": "github",
-      "version": "0.66.0",
+      "version": "0.67.1",
       "source": {
-        "id": "pkg:github/dprint/dprint@0.66.0",
+        "id": "pkg:github/dprint/dprint@0.67.1",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -11459,11 +11459,11 @@
     },
     "efm": {
       "name": "efm",
-      "purl": "pkg:github/mattn/efm-langserver@v0.0.57",
+      "purl": "pkg:github/mattn/efm-langserver@v0.0.58",
       "type": "github",
-      "version": "v0.0.57",
+      "version": "v0.0.58",
       "source": {
-        "id": "pkg:github/mattn/efm-langserver@v0.0.57",
+        "id": "pkg:github/mattn/efm-langserver@v0.0.58",
         "asset": [
           {
             "target": "darwin_x64",
@@ -11560,11 +11560,11 @@
     },
     "elp": {
       "name": "elp",
-      "purl": "pkg:github/WhatsApp/erlang-language-platform@2026-11-30",
+      "purl": "pkg:github/WhatsApp/erlang-language-platform@2026-12-14",
       "type": "github",
-      "version": "2026-11-30",
+      "version": "2026-12-14",
       "source": {
-        "id": "pkg:github/WhatsApp/erlang-language-platform@2026-11-30",
+        "id": "pkg:github/WhatsApp/erlang-language-platform@2026-12-14",
         "asset": [
           {
             "target": "linux_x64_gnu",
@@ -11616,11 +11616,11 @@
     },
     "emmet-language-server": {
       "name": "emmet-language-server",
-      "purl": "pkg:npm/@olrtg/emmet-language-server@2.8.0",
+      "purl": "pkg:npm/@olrtg/emmet-language-server@2.8.1",
       "type": "npm",
-      "version": "2.8.0",
+      "version": "2.8.1",
       "source": {
-        "id": "pkg:npm/@olrtg/emmet-language-server@2.8.0"
+        "id": "pkg:npm/@olrtg/emmet-language-server@2.8.1"
       },
       "bin": {
         "emmet-language-server": "npm:emmet-language-server"
@@ -11845,11 +11845,11 @@
     },
     "expert": {
       "name": "expert",
-      "purl": "pkg:github/elixir-lang/expert@v0.2.4",
+      "purl": "pkg:github/elixir-lang/expert@v0.2.6",
       "type": "github",
-      "version": "v0.2.4",
+      "version": "v0.2.6",
       "source": {
-        "id": "pkg:github/elixir-lang/expert@v0.2.4",
+        "id": "pkg:github/elixir-lang/expert@v0.2.6",
         "asset": [
           {
             "target": "darwin_x64",
@@ -12014,11 +12014,11 @@
     },
     "fsautocomplete": {
       "name": "fsautocomplete",
-      "purl": "pkg:nuget/fsautocomplete@0.83.0",
+      "purl": "pkg:nuget/fsautocomplete@0.88.2",
       "type": "nuget",
-      "version": "0.83.0",
+      "version": "0.88.2",
       "source": {
-        "id": "pkg:nuget/fsautocomplete@0.83.0"
+        "id": "pkg:nuget/fsautocomplete@0.88.2"
       },
       "bin": {
         "fsautocomplete": "nuget:fsautocomplete"
@@ -12202,11 +12202,11 @@
     },
     "gn-language-server": {
       "name": "gn-language-server",
-      "purl": "pkg:github/google/gn-language-server@v1.16.0",
+      "purl": "pkg:github/google/gn-language-server@v1.17.1",
       "type": "github",
-      "version": "v1.16.0",
+      "version": "v1.17.1",
       "source": {
-        "id": "pkg:github/google/gn-language-server@v1.16.0",
+        "id": "pkg:github/google/gn-language-server@v1.17.1",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -12250,11 +12250,11 @@
     },
     "gopls": {
       "name": "gopls",
-      "purl": "pkg:golang/golang.org/x/tools/gopls@v0.24.0",
+      "purl": "pkg:golang/golang.org/x/tools/gopls@v0.25.0",
       "type": "golang",
-      "version": "v0.24.0",
+      "version": "v0.25.0",
       "source": {
-        "id": "pkg:golang/golang.org/x/tools/gopls@v0.24.0"
+        "id": "pkg:golang/golang.org/x/tools/gopls@v0.25.0"
       },
       "bin": {
         "gopls": "golang:gopls"
@@ -12305,11 +12305,11 @@
     },
     "graphql-language-service-cli": {
       "name": "graphql-language-service-cli",
-      "purl": "pkg:npm/graphql-language-service-cli@4.0.1",
+      "purl": "pkg:npm/graphql-language-service-cli@5.0.0",
       "type": "npm",
-      "version": "4.0.1",
+      "version": "5.0.0",
       "source": {
-        "id": "pkg:npm/graphql-language-service-cli@4.0.1"
+        "id": "pkg:npm/graphql-language-service-cli@5.0.0"
       },
       "bin": {
         "graphql-lsp": "npm:graphql-lsp"
@@ -12342,11 +12342,11 @@
     },
     "harper-ls": {
       "name": "harper-ls",
-      "purl": "pkg:github/elijah-potter/harper@v3.3.0",
+      "purl": "pkg:github/elijah-potter/harper@v3.4.0",
       "type": "github",
-      "version": "v3.3.0",
+      "version": "v3.4.0",
       "source": {
-        "id": "pkg:github/elijah-potter/harper@v3.3.0",
+        "id": "pkg:github/elijah-potter/harper@v3.4.0",
         "asset": [
           {
             "target": "linux_x64_gnu",
@@ -12548,11 +12548,11 @@
     },
     "herb-language-server": {
       "name": "herb-language-server",
-      "purl": "pkg:npm/@herb-tools/language-server@0.11.2",
+      "purl": "pkg:npm/@herb-tools/language-server@0.11.3",
       "type": "npm",
-      "version": "0.11.2",
+      "version": "0.11.3",
       "source": {
-        "id": "pkg:npm/@herb-tools/language-server@0.11.2"
+        "id": "pkg:npm/@herb-tools/language-server@0.11.3"
       },
       "bin": {
         "herb-language-server": "npm:herb-language-server"
@@ -12782,11 +12782,11 @@
     },
     "jayvee-language-server": {
       "name": "jayvee-language-server",
-      "purl": "pkg:github/jvalue/jayvee@v0.5.0-alpha",
+      "purl": "pkg:github/jvalue/jayvee@v0.6.4-alpha",
       "type": "github",
-      "version": "v0.5.0-alpha",
+      "version": "v0.6.4-alpha",
       "source": {
-        "id": "pkg:github/jvalue/jayvee@v0.5.0-alpha",
+        "id": "pkg:github/jvalue/jayvee@v0.6.4-alpha",
         "asset": {
           "file": "jayvee.vsix"
         }
@@ -12940,11 +12940,11 @@
     },
     "jls": {
       "name": "jls",
-      "purl": "pkg:github/idelice/jls@v0.12.0",
+      "purl": "pkg:github/idelice/jls@v5.0.1",
       "type": "github",
-      "version": "v0.12.0",
+      "version": "v5.0.1",
       "source": {
-        "id": "pkg:github/idelice/jls@v0.12.0",
+        "id": "pkg:github/idelice/jls@v5.0.1",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -13056,11 +13056,11 @@
     },
     "jsonnet-language-server": {
       "name": "jsonnet-language-server",
-      "purl": "pkg:golang/github.com/grafana/jsonnet-language-server@v0.17.0",
+      "purl": "pkg:golang/github.com/grafana/jsonnet-language-server@v0.18.0",
       "type": "golang",
-      "version": "v0.17.0",
+      "version": "v0.18.0",
       "source": {
-        "id": "pkg:golang/github.com/grafana/jsonnet-language-server@v0.17.0"
+        "id": "pkg:golang/github.com/grafana/jsonnet-language-server@v0.18.0"
       },
       "bin": {
         "jsonnet-language-server": "golang:jsonnet-language-server"
@@ -13102,11 +13102,11 @@
     },
     "just-lsp": {
       "name": "just-lsp",
-      "purl": "pkg:github/terror/just-lsp@0.13.0",
+      "purl": "pkg:github/terror/just-lsp@0.13.1",
       "type": "github",
-      "version": "0.13.0",
+      "version": "0.13.1",
       "source": {
-        "id": "pkg:github/terror/just-lsp@0.13.0",
+        "id": "pkg:github/terror/just-lsp@0.13.1",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -13218,11 +13218,11 @@
     },
     "kcl": {
       "name": "kcl",
-      "purl": "pkg:github/kcl-lang/kcl@v0.13.3",
+      "purl": "pkg:github/kcl-lang/kcl@v0.13.4",
       "type": "github",
-      "version": "v0.13.3",
+      "version": "v0.13.4",
       "source": {
-        "id": "pkg:github/kcl-lang/kcl@v0.13.3",
+        "id": "pkg:github/kcl-lang/kcl@v0.13.4",
         "asset": [
           {
             "target": "darwin_x64",
@@ -13551,11 +13551,11 @@
     },
     "lemminx": {
       "name": "lemminx",
-      "purl": "pkg:github/redhat-developer/vscode-xml@0.30.0",
+      "purl": "pkg:github/redhat-developer/vscode-xml@0.31.0",
       "type": "github",
-      "version": "0.30.0",
+      "version": "0.31.0",
       "source": {
-        "id": "pkg:github/redhat-developer/vscode-xml@0.30.0",
+        "id": "pkg:github/redhat-developer/vscode-xml@0.31.0",
         "asset": [
           {
             "target": "darwin_x64",
@@ -13799,11 +13799,11 @@
     },
     "lua-language-server": {
       "name": "lua-language-server",
-      "purl": "pkg:github/LuaLS/lua-language-server@3.19.2",
+      "purl": "pkg:github/LuaLS/lua-language-server@3.19.4",
       "type": "github",
-      "version": "3.19.2",
+      "version": "3.19.4",
       "source": {
-        "id": "pkg:github/LuaLS/lua-language-server@3.19.2",
+        "id": "pkg:github/LuaLS/lua-language-server@3.19.4",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -13844,11 +13844,11 @@
     },
     "luau-lsp": {
       "name": "luau-lsp",
-      "purl": "pkg:github/JohnnyMorganz/luau-lsp@1.70.1",
+      "purl": "pkg:github/JohnnyMorganz/luau-lsp@1.71.0",
       "type": "github",
-      "version": "1.70.1",
+      "version": "1.71.0",
       "source": {
-        "id": "pkg:github/JohnnyMorganz/luau-lsp@1.70.1",
+        "id": "pkg:github/JohnnyMorganz/luau-lsp@1.71.0",
         "asset": [
           {
             "target": [
@@ -13988,11 +13988,11 @@
     },
     "marko-language-server": {
       "name": "marko-language-server",
-      "purl": "pkg:npm/%40marko/language-server@3.7.0",
+      "purl": "pkg:npm/%40marko/language-server@3.7.2",
       "type": "npm",
-      "version": "3.7.0",
+      "version": "3.7.2",
       "source": {
-        "id": "pkg:npm/%40marko/language-server@3.7.0"
+        "id": "pkg:npm/%40marko/language-server@3.7.2"
       },
       "bin": {
         "marko-language-server": "npm:marko-language-server"
@@ -14063,11 +14063,11 @@
     },
     "mdx-analyzer": {
       "name": "mdx-analyzer",
-      "purl": "pkg:npm/%40mdx-js/language-server@0.6.4",
+      "purl": "pkg:npm/%40mdx-js/language-server@0.7.0",
       "type": "npm",
-      "version": "0.6.4",
+      "version": "0.7.0",
       "source": {
-        "id": "pkg:npm/%40mdx-js/language-server@0.6.4"
+        "id": "pkg:npm/%40mdx-js/language-server@0.7.0"
       },
       "bin": {
         "mdx-language-server": "npm:mdx-language-server"
@@ -14239,11 +14239,11 @@
     },
     "mpls": {
       "name": "mpls",
-      "purl": "pkg:github/mhersson/mpls@v0.24.0",
+      "purl": "pkg:github/mhersson/mpls@v0.24.1",
       "type": "github",
-      "version": "v0.24.0",
+      "version": "v0.24.1",
       "source": {
-        "id": "pkg:github/mhersson/mpls@v0.24.0",
+        "id": "pkg:github/mhersson/mpls@v0.24.1",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -14288,11 +14288,11 @@
     },
     "ms-terraform-lsp": {
       "name": "ms-terraform-lsp",
-      "purl": "pkg:github/Azure/ms-terraform-lsp@v0.10.0",
+      "purl": "pkg:github/Azure/ms-terraform-lsp@v0.10.1",
       "type": "github",
-      "version": "v0.10.0",
+      "version": "v0.10.1",
       "source": {
-        "id": "pkg:github/Azure/ms-terraform-lsp@v0.10.0",
+        "id": "pkg:github/Azure/ms-terraform-lsp@v0.10.1",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -14511,11 +14511,11 @@
     },
     "nil": {
       "name": "nil",
-      "purl": "pkg:cargo/nil@2025-06-13?repository_url=https://github.com/oxalica/nil",
+      "purl": "pkg:cargo/nil@2026-07-23?repository_url=https://github.com/oxalica/nil",
       "type": "cargo",
-      "version": "2025-06-13",
+      "version": "2026-07-23",
       "source": {
-        "id": "pkg:cargo/nil@2025-06-13?repository_url=https://github.com/oxalica/nil"
+        "id": "pkg:cargo/nil@2026-07-23?repository_url=https://github.com/oxalica/nil"
       },
       "bin": {
         "nil": "cargo:nil"
@@ -14607,11 +14607,11 @@
     },
     "nlpplus-language-server": {
       "name": "nlpplus-language-server",
-      "purl": "pkg:npm/nlpplus-language-server@4.3.19",
+      "purl": "pkg:npm/nlpplus-language-server@4.3.20",
       "type": "npm",
-      "version": "4.3.19",
+      "version": "4.3.20",
       "source": {
-        "id": "pkg:npm/nlpplus-language-server@4.3.19"
+        "id": "pkg:npm/nlpplus-language-server@4.3.20"
       },
       "bin": {
         "nlpplus-language-server": "npm:nlpplus-language-server"
@@ -14907,11 +14907,11 @@
     },
     "openedge-language-server": {
       "name": "openedge-language-server",
-      "purl": "pkg:github/vscode-abl/vscode-abl@V1.4.21",
+      "purl": "pkg:github/vscode-abl/vscode-abl@V1.38.0",
       "type": "github",
-      "version": "V1.4.21",
+      "version": "V1.38.0",
       "source": {
-        "id": "pkg:github/vscode-abl/vscode-abl@V1.4.21",
+        "id": "pkg:github/vscode-abl/vscode-abl@V1.38.0",
         "asset": {
           "file": "abl-lsp.jar"
         }
@@ -14957,11 +14957,11 @@
     },
     "oxlint": {
       "name": "oxlint",
-      "purl": "pkg:npm/oxlint@1.95.0",
+      "purl": "pkg:npm/oxlint@1.98.0",
       "type": "npm",
-      "version": "1.95.0",
+      "version": "1.98.0",
       "source": {
-        "id": "pkg:npm/oxlint@1.95.0"
+        "id": "pkg:npm/oxlint@1.98.0"
       },
       "bin": {
         "oxlint": "npm:oxlint"
@@ -14975,11 +14975,11 @@
     },
     "panache": {
       "name": "panache",
-      "purl": "pkg:github/jolars/panache@v3.20.0",
+      "purl": "pkg:github/jolars/panache@v3.21.0",
       "type": "github",
-      "version": "v3.20.0",
+      "version": "v3.21.0",
       "source": {
-        "id": "pkg:github/jolars/panache@v3.20.0",
+        "id": "pkg:github/jolars/panache@v3.21.0",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -15036,11 +15036,11 @@
     },
     "pbls": {
       "name": "pbls",
-      "purl": "pkg:cargo/pbls@1.0.1?repository_url=https://git.sr.ht/~rrc/pbls",
+      "purl": "pkg:cargo/pbls@1.0.7?repository_url=https://git.sr.ht/~rrc/pbls",
       "type": "cargo",
-      "version": "1.0.1",
+      "version": "1.0.7",
       "source": {
-        "id": "pkg:cargo/pbls@1.0.1?repository_url=https://git.sr.ht/~rrc/pbls"
+        "id": "pkg:cargo/pbls@1.0.7?repository_url=https://git.sr.ht/~rrc/pbls"
       },
       "bin": {
         "pbls": "cargo:pbls"
@@ -15215,11 +15215,11 @@
     },
     "pkl-lsp": {
       "name": "pkl-lsp",
-      "purl": "pkg:github/apple/pkl-lsp@0.9.0",
+      "purl": "pkg:github/apple/pkl-lsp@0.10.0",
       "type": "github",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "source": {
-        "id": "pkg:github/apple/pkl-lsp@0.9.0",
+        "id": "pkg:github/apple/pkl-lsp@0.10.0",
         "asset": {
           "file": "pkl-lsp-{{ version }}.jar"
         }
@@ -15590,11 +15590,11 @@
     },
     "pyrefly": {
       "name": "pyrefly",
-      "purl": "pkg:pypi/pyrefly@1.5.1",
+      "purl": "pkg:pypi/pyrefly@1.5.3",
       "type": "pypi",
-      "version": "1.5.1",
+      "version": "1.5.3",
       "source": {
-        "id": "pkg:pypi/pyrefly@1.5.1"
+        "id": "pkg:pypi/pyrefly@1.5.3"
       },
       "bin": {
         "pyrefly": "pypi:pyrefly"
@@ -15659,11 +15659,11 @@
     },
     "qmlls": {
       "name": "qmlls",
-      "purl": "pkg:github/TheQtCompanyRnD/qmlls-workflow@0.7",
+      "purl": "pkg:github/TheQtCompanyRnD/qmlls-workflow@0.10",
       "type": "github",
-      "version": "0.7",
+      "version": "0.10",
       "source": {
-        "id": "pkg:github/TheQtCompanyRnD/qmlls-workflow@0.7",
+        "id": "pkg:github/TheQtCompanyRnD/qmlls-workflow@0.10",
         "asset": [
           {
             "target": [
@@ -15935,11 +15935,11 @@
     },
     "regal": {
       "name": "regal",
-      "purl": "pkg:github/styrainc/regal@v0.43.0",
+      "purl": "pkg:github/styrainc/regal@v2.2.3",
       "type": "github",
-      "version": "v0.43.0",
+      "version": "v2.2.3",
       "source": {
-        "id": "pkg:github/styrainc/regal@v0.43.0",
+        "id": "pkg:github/styrainc/regal@v2.2.3",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -16042,11 +16042,11 @@
     },
     "robotcode": {
       "name": "robotcode",
-      "purl": "pkg:pypi/robotcode@2.8.0?extra=all",
+      "purl": "pkg:pypi/robotcode@2.9.0?extra=all",
       "type": "pypi",
-      "version": "2.8.0",
+      "version": "2.9.0",
       "source": {
-        "id": "pkg:pypi/robotcode@2.8.0?extra=all"
+        "id": "pkg:pypi/robotcode@2.9.0?extra=all"
       },
       "bin": {
         "robotcode": "pypi:robotcode"
@@ -16115,11 +16115,11 @@
     },
     "roslyn-language-server": {
       "name": "roslyn-language-server",
-      "purl": "pkg:nuget/roslyn-language-server@5.12.0-1.26426.8",
+      "purl": "pkg:nuget/roslyn-language-server@5.13.0-1.26514.10",
       "type": "nuget",
-      "version": "5.12.0-1.26426.8",
+      "version": "5.13.0-1.26514.10",
       "source": {
-        "id": "pkg:nuget/roslyn-language-server@5.12.0-1.26426.8"
+        "id": "pkg:nuget/roslyn-language-server@5.13.0-1.26514.10"
       },
       "bin": {
         "roslyn-language-server": "nuget:roslyn-language-server"
@@ -16239,11 +16239,11 @@
     },
     "ruff": {
       "name": "ruff",
-      "purl": "pkg:github/astral-sh/ruff@0.17.6",
+      "purl": "pkg:github/astral-sh/ruff@0.17.7",
       "type": "github",
-      "version": "0.17.6",
+      "version": "0.17.7",
       "source": {
-        "id": "pkg:github/astral-sh/ruff@0.17.6",
+        "id": "pkg:github/astral-sh/ruff@0.17.7",
         "asset": [
           {
             "target": "darwin_x64",
@@ -16313,11 +16313,11 @@
     },
     "rumdl": {
       "name": "rumdl",
-      "purl": "pkg:github/rvben/rumdl@v0.3.10",
+      "purl": "pkg:github/rvben/rumdl@v0.4.2",
       "type": "github",
-      "version": "v0.3.10",
+      "version": "v0.4.2",
       "source": {
-        "id": "pkg:github/rvben/rumdl@v0.3.10",
+        "id": "pkg:github/rvben/rumdl@v0.4.2",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -16367,11 +16367,11 @@
     },
     "rust-analyzer": {
       "name": "rust-analyzer",
-      "purl": "pkg:github/rust-lang/rust-analyzer@2026-11-30",
+      "purl": "pkg:github/rust-lang/rust-analyzer@2026-12-14",
       "type": "github",
-      "version": "2026-11-30",
+      "version": "2026-12-14",
       "source": {
-        "id": "pkg:github/rust-lang/rust-analyzer@2026-11-30",
+        "id": "pkg:github/rust-lang/rust-analyzer@2026-12-14",
         "asset": [
           {
             "target": "linux_x64_gnu",
@@ -16421,11 +16421,11 @@
     },
     "rust-glancer": {
       "name": "rust-glancer",
-      "purl": "pkg:github/rust-glancer/rust-glancer@v0.5.2",
+      "purl": "pkg:github/rust-glancer/rust-glancer@v0.5.3",
       "type": "github",
-      "version": "v0.5.2",
+      "version": "v0.5.3",
       "source": {
-        "id": "pkg:github/rust-glancer/rust-glancer@v0.5.2",
+        "id": "pkg:github/rust-glancer/rust-glancer@v0.5.3",
         "asset": [
           {
             "target": "linux_x64_gnu",
@@ -16465,11 +16465,11 @@
     },
     "rust_hdl": {
       "name": "rust_hdl",
-      "purl": "pkg:github/vhdl-ls/rust_hdl@v0.88.0",
+      "purl": "pkg:github/vhdl-ls/rust_hdl@v0.89.0",
       "type": "github",
-      "version": "v0.88.0",
+      "version": "v0.89.0",
       "source": {
-        "id": "pkg:github/vhdl-ls/rust_hdl@v0.88.0",
+        "id": "pkg:github/vhdl-ls/rust_hdl@v0.89.0",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -16561,11 +16561,11 @@
     },
     "shopify-cli": {
       "name": "shopify-cli",
-      "purl": "pkg:npm/%40shopify/cli@5.1.0",
+      "purl": "pkg:npm/%40shopify/cli@5.2.6",
       "type": "npm",
-      "version": "5.1.0",
+      "version": "5.2.6",
       "source": {
-        "id": "pkg:npm/%40shopify/cli@5.1.0"
+        "id": "pkg:npm/%40shopify/cli@5.2.6"
       },
       "bin": {
         "shopify": "npm:shopify"
@@ -16578,11 +16578,11 @@
     },
     "shuck": {
       "name": "shuck",
-      "purl": "pkg:github/ewhauser/shuck@v0.2.12",
+      "purl": "pkg:github/ewhauser/shuck@v0.2.13",
       "type": "github",
-      "version": "v0.2.12",
+      "version": "v0.2.13",
       "source": {
-        "id": "pkg:github/ewhauser/shuck@v0.2.12",
+        "id": "pkg:github/ewhauser/shuck@v0.2.13",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -16630,11 +16630,11 @@
     },
     "sith-language-server": {
       "name": "sith-language-server",
-      "purl": "pkg:github/LaBatata101/sith-language-server@v0.2.2-alpha",
+      "purl": "pkg:github/LaBatata101/sith-language-server@v0.2.4-alpha",
       "type": "github",
-      "version": "v0.2.2-alpha",
+      "version": "v0.2.4-alpha",
       "source": {
-        "id": "pkg:github/LaBatata101/sith-language-server@v0.2.2-alpha",
+        "id": "pkg:github/LaBatata101/sith-language-server@v0.2.4-alpha",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -16688,11 +16688,11 @@
     },
     "slang": {
       "name": "slang",
-      "purl": "pkg:github/shader-slang/slang@v2026.23",
+      "purl": "pkg:github/shader-slang/slang@v2026.24.1",
       "type": "github",
-      "version": "v2026.23",
+      "version": "v2026.24.1",
       "source": {
-        "id": "pkg:github/shader-slang/slang@v2026.23",
+        "id": "pkg:github/shader-slang/slang@v2026.24.1",
         "asset": [
           {
             "target": "linux_x64_gnu",
@@ -16831,11 +16831,11 @@
     },
     "smithy-language-server": {
       "name": "smithy-language-server",
-      "purl": "pkg:github/awslabs/smithy-language-server@0.10.0",
+      "purl": "pkg:github/awslabs/smithy-language-server@0.11.0",
       "type": "github",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "source": {
-        "id": "pkg:github/awslabs/smithy-language-server@0.10.0",
+        "id": "pkg:github/awslabs/smithy-language-server@0.11.0",
         "asset": [
           {
             "target": "darwin_x64",
@@ -16893,11 +16893,11 @@
     },
     "snyk": {
       "name": "snyk",
-      "purl": "pkg:github/snyk/cli@v1.1309.0",
+      "purl": "pkg:github/snyk/cli@v1.1309.1",
       "type": "github",
-      "version": "v1.1309.0",
+      "version": "v1.1309.1",
       "source": {
-        "id": "pkg:github/snyk/cli@v1.1309.0",
+        "id": "pkg:github/snyk/cli@v1.1309.1",
         "asset": [
           {
             "target": "darwin_x64",
@@ -16952,11 +16952,11 @@
     },
     "snyk-ls": {
       "name": "snyk-ls",
-      "purl": "pkg:github/snyk/snyk-ls@v20250325.145416",
+      "purl": "pkg:github/snyk/snyk-ls@v20261214.130209",
       "type": "github",
-      "version": "v20250325.145416",
+      "version": "v20261214.130209",
       "source": {
-        "id": "pkg:github/snyk/snyk-ls@v20250325.145416",
+        "id": "pkg:github/snyk/snyk-ls@v20261214.130209",
         "asset": [
           {
             "target": "darwin_x64",
@@ -17043,11 +17043,11 @@
     },
     "solang-llvm": {
       "name": "solang-llvm",
-      "purl": "pkg:github/hyperledger/solang-llvm@llvm15-0",
+      "purl": "pkg:github/hyperledger/solang-llvm@llvm16-0",
       "type": "github",
-      "version": "llvm15-0",
+      "version": "llvm16-0",
       "source": {
-        "id": "pkg:github/hyperledger/solang-llvm@llvm15-0",
+        "id": "pkg:github/hyperledger/solang-llvm@llvm16-0",
         "asset": [
           {
             "target": "darwin_x64",
@@ -17078,11 +17078,11 @@
     },
     "solargraph": {
       "name": "solargraph",
-      "purl": "pkg:gem/solargraph@0.62.2",
+      "purl": "pkg:gem/solargraph@0.63.0",
       "type": "gem",
-      "version": "0.62.2",
+      "version": "0.63.0",
       "source": {
-        "id": "pkg:gem/solargraph@0.62.2"
+        "id": "pkg:gem/solargraph@0.63.0"
       },
       "bin": {
         "solargraph": "gem:solargraph"
@@ -17095,11 +17095,11 @@
     },
     "solidity": {
       "name": "solidity",
-      "purl": "pkg:github/ethereum/solidity@v0.8.39",
+      "purl": "pkg:github/ethereum/solidity@v0.9.0",
       "type": "github",
-      "version": "v0.8.39",
+      "version": "v0.9.0",
       "source": {
-        "id": "pkg:github/ethereum/solidity@v0.8.39",
+        "id": "pkg:github/ethereum/solidity@v0.9.0",
         "asset": [
           {
             "target": [
@@ -17146,11 +17146,11 @@
     },
     "some-sass-language-server": {
       "name": "some-sass-language-server",
-      "purl": "pkg:npm/some-sass-language-server@2.3.9",
+      "purl": "pkg:npm/some-sass-language-server@2.3.10",
       "type": "npm",
-      "version": "2.3.9",
+      "version": "2.3.10",
       "source": {
-        "id": "pkg:npm/some-sass-language-server@2.3.9"
+        "id": "pkg:npm/some-sass-language-server@2.3.10"
       },
       "bin": {
         "some-sass-language-server": "npm:some-sass-language-server"
@@ -17163,11 +17163,11 @@
     },
     "sorbet": {
       "name": "sorbet",
-      "purl": "pkg:gem/sorbet@0.6.13734",
+      "purl": "pkg:gem/sorbet@0.6.13774",
       "type": "gem",
-      "version": "0.6.13734",
+      "version": "0.6.13774",
       "source": {
-        "id": "pkg:gem/sorbet@0.6.13734",
+        "id": "pkg:gem/sorbet@0.6.13774",
         "supported_platforms": [
           "unix"
         ]
@@ -17337,11 +17337,11 @@
     },
     "steep": {
       "name": "steep",
-      "purl": "pkg:gem/steep@2.1.0",
+      "purl": "pkg:gem/steep@2.2.0",
       "type": "gem",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "source": {
-        "id": "pkg:gem/steep@2.1.0"
+        "id": "pkg:gem/steep@2.2.0"
       },
       "bin": {
         "steep": "gem:steep"
@@ -17424,11 +17424,11 @@
     },
     "stylua": {
       "name": "stylua",
-      "purl": "pkg:github/johnnymorganz/stylua@v2.6.0",
+      "purl": "pkg:github/johnnymorganz/stylua@v2.7.0",
       "type": "github",
-      "version": "v2.6.0",
+      "version": "v2.7.0",
       "source": {
-        "id": "pkg:github/johnnymorganz/stylua@v2.6.0",
+        "id": "pkg:github/johnnymorganz/stylua@v2.7.0",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -17525,11 +17525,11 @@
     },
     "svelte-language-server": {
       "name": "svelte-language-server",
-      "purl": "pkg:npm/svelte-language-server@0.18.6",
+      "purl": "pkg:npm/svelte-language-server@0.19.1",
       "type": "npm",
-      "version": "0.18.6",
+      "version": "0.19.1",
       "source": {
-        "id": "pkg:npm/svelte-language-server@0.18.6",
+        "id": "pkg:npm/svelte-language-server@0.19.1",
         "extra_packages": [
           "typescript-svelte-plugin"
         ]
@@ -17627,11 +17627,11 @@
     },
     "systemd-lsp": {
       "name": "systemd-lsp",
-      "purl": "pkg:github/JFryy/systemd-lsp@v2026.11.02",
+      "purl": "pkg:github/JFryy/systemd-lsp@v2026.12.03",
       "type": "github",
-      "version": "v2026.11.02",
+      "version": "v2026.12.03",
       "source": {
-        "id": "pkg:github/JFryy/systemd-lsp@v2026.11.02",
+        "id": "pkg:github/JFryy/systemd-lsp@v2026.12.03",
         "asset": [
           {
             "target": "darwin_x64",
@@ -18128,11 +18128,11 @@
     },
     "thriftls": {
       "name": "thriftls",
-      "purl": "pkg:github/joyme123/thrift-ls@v0.2.12",
+      "purl": "pkg:github/joyme123/thrift-ls@v0.2.13",
       "type": "github",
-      "version": "v0.2.12",
+      "version": "v0.2.13",
       "source": {
-        "id": "pkg:github/joyme123/thrift-ls@v0.2.12",
+        "id": "pkg:github/joyme123/thrift-ls@v0.2.13",
         "asset": [
           {
             "target": "darwin_x64",
@@ -18175,11 +18175,11 @@
     },
     "tilt": {
       "name": "tilt",
-      "purl": "pkg:github/tilt-dev/tilt@v0.37.9",
+      "purl": "pkg:github/tilt-dev/tilt@v0.38.0",
       "type": "github",
-      "version": "v0.37.9",
+      "version": "v0.38.0",
       "source": {
-        "id": "pkg:github/tilt-dev/tilt@v0.37.9",
+        "id": "pkg:github/tilt-dev/tilt@v0.38.0",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -18234,11 +18234,11 @@
     },
     "tinymist": {
       "name": "tinymist",
-      "purl": "pkg:github/Myriad-Dreamin/tinymist@v0.15.12",
+      "purl": "pkg:github/Myriad-Dreamin/tinymist@v0.15.14",
       "type": "github",
-      "version": "v0.15.12",
+      "version": "v0.15.14",
       "source": {
-        "id": "pkg:github/Myriad-Dreamin/tinymist@v0.15.12",
+        "id": "pkg:github/Myriad-Dreamin/tinymist@v0.15.14",
         "asset": [
           {
             "target": "linux_x64_gnu",
@@ -18344,11 +18344,11 @@
     },
     "tombi": {
       "name": "tombi",
-      "purl": "pkg:github/tombi-toml/tombi@v1.11.3",
+      "purl": "pkg:github/tombi-toml/tombi@v1.12.0",
       "type": "github",
-      "version": "v1.11.3",
+      "version": "v1.12.0",
       "source": {
-        "id": "pkg:github/tombi-toml/tombi@v1.11.3",
+        "id": "pkg:github/tombi-toml/tombi@v1.12.0",
         "asset": [
           {
             "target": "darwin_x64",
@@ -18478,11 +18478,11 @@
     },
     "tsp-server": {
       "name": "tsp-server",
-      "purl": "pkg:npm/%40typespec/compiler@1.18.0",
+      "purl": "pkg:npm/%40typespec/compiler@1.19.0",
       "type": "npm",
-      "version": "1.18.0",
+      "version": "1.19.0",
       "source": {
-        "id": "pkg:npm/%40typespec/compiler@1.18.0"
+        "id": "pkg:npm/%40typespec/compiler@1.19.0"
       },
       "bin": {
         "tsp-server": "npm:tsp-server"
@@ -18529,11 +18529,11 @@
     },
     "ty": {
       "name": "ty",
-      "purl": "pkg:pypi/ty@0.0.115",
+      "purl": "pkg:pypi/ty@1.4.0",
       "type": "pypi",
-      "version": "0.0.115",
+      "version": "1.4.0",
       "source": {
-        "id": "pkg:pypi/ty@0.0.115"
+        "id": "pkg:pypi/ty@1.4.0"
       },
       "bin": {
         "ty": "pypi:ty"
@@ -18567,11 +18567,11 @@
     },
     "typos-lsp": {
       "name": "typos-lsp",
-      "purl": "pkg:github/tekumara/typos-vscode@v0.1.58",
+      "purl": "pkg:github/tekumara/typos-vscode@v0.1.59",
       "type": "github",
-      "version": "v0.1.58",
+      "version": "v0.1.59",
       "source": {
-        "id": "pkg:github/tekumara/typos-vscode@v0.1.58",
+        "id": "pkg:github/tekumara/typos-vscode@v0.1.59",
         "asset": [
           {
             "target": "darwin_x64",
@@ -18778,11 +18778,11 @@
     },
     "verible": {
       "name": "verible",
-      "purl": "pkg:github/chipsalliance/verible@v0.0-4306-g230db676",
+      "purl": "pkg:github/chipsalliance/verible@v0.0-4318-g18044dc8",
       "type": "github",
-      "version": "v0.0-4306-g230db676",
+      "version": "v0.0-4318-g18044dc8",
       "source": {
-        "id": "pkg:github/chipsalliance/verible@v0.0-4306-g230db676",
+        "id": "pkg:github/chipsalliance/verible@v0.0-4318-g18044dc8",
         "asset": [
           {
             "target": "linux_x64",
@@ -18868,11 +18868,11 @@
     },
     "veryl-ls": {
       "name": "veryl-ls",
-      "purl": "pkg:github/veryl-lang/veryl@v0.22.1",
+      "purl": "pkg:github/veryl-lang/veryl@v0.23.0",
       "type": "github",
-      "version": "v0.22.1",
+      "version": "v0.23.0",
       "source": {
-        "id": "pkg:github/veryl-lang/veryl@v0.22.1",
+        "id": "pkg:github/veryl-lang/veryl@v0.23.0",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -18962,11 +18962,11 @@
     },
     "visualforce-language-server": {
       "name": "visualforce-language-server",
-      "purl": "pkg:github/forcedotcom/salesforcedx-vscode@v68.14.1",
+      "purl": "pkg:github/forcedotcom/salesforcedx-vscode@v68.22.0",
       "type": "github",
-      "version": "v68.14.1",
+      "version": "v68.22.0",
       "source": {
-        "id": "pkg:github/forcedotcom/salesforcedx-vscode@v68.14.1",
+        "id": "pkg:github/forcedotcom/salesforcedx-vscode@v68.22.0",
         "asset": {
           "file": "salesforcedx-vscode-visualforce-{{ version | strip_prefix \"v\" }}.vsix"
         }
@@ -19087,11 +19087,11 @@
     },
     "vue-language-server": {
       "name": "vue-language-server",
-      "purl": "pkg:npm/%40vue/language-server@3.3.14",
+      "purl": "pkg:npm/%40vue/language-server@3.4.2",
       "type": "npm",
-      "version": "3.3.14",
+      "version": "3.4.2",
       "source": {
-        "id": "pkg:npm/%40vue/language-server@3.3.14",
+        "id": "pkg:npm/%40vue/language-server@3.4.2",
         "extra_packages": [
           "typescript@6.0.3",
           "@vue/typescript-plugin"
@@ -19203,11 +19203,11 @@
     },
     "wgsl-analyzer": {
       "name": "wgsl-analyzer",
-      "purl": "pkg:github/wgsl-analyzer/wgsl-analyzer@2026-11-02",
+      "purl": "pkg:github/wgsl-analyzer/wgsl-analyzer@2026-11-02.1",
       "type": "github",
-      "version": "2026-11-02",
+      "version": "2026-11-02.1",
       "source": {
-        "id": "pkg:github/wgsl-analyzer/wgsl-analyzer@2026-11-02",
+        "id": "pkg:github/wgsl-analyzer/wgsl-analyzer@2026-11-02.1",
         "asset": [
           {
             "target": "linux_x64_gnu",
@@ -19327,11 +19327,11 @@
     },
     "zeek-language-server": {
       "name": "zeek-language-server",
-      "purl": "pkg:github/bbannier/zeek-language-server@v0.77.1",
+      "purl": "pkg:github/bbannier/zeek-language-server@v0.78.1",
       "type": "github",
-      "version": "v0.77.1",
+      "version": "v0.78.1",
       "source": {
-        "id": "pkg:github/bbannier/zeek-language-server@v0.77.1",
+        "id": "pkg:github/bbannier/zeek-language-server@v0.78.1",
         "asset": [
           {
             "target": "linux_x64_gnu",
@@ -19400,11 +19400,11 @@
     },
     "zls": {
       "name": "zls",
-      "purl": "pkg:github/zigtools/zls@0.17.0",
+      "purl": "pkg:github/zigtools/zls@0.17.1",
       "type": "github",
-      "version": "0.17.0",
+      "version": "0.17.1",
       "source": {
-        "id": "pkg:github/zigtools/zls@0.17.0",
+        "id": "pkg:github/zigtools/zls@0.17.1",
         "asset": [
           {
             "target": "darwin_arm64",
@@ -19455,11 +19455,11 @@
     },
     "zuban": {
       "name": "zuban",
-      "purl": "pkg:pypi/zuban@0.11.1",
+      "purl": "pkg:pypi/zuban@0.11.2",
       "type": "pypi",
-      "version": "0.11.1",
+      "version": "0.11.2",
       "source": {
-        "id": "pkg:pypi/zuban@0.11.1"
+        "id": "pkg:pypi/zuban@0.11.2"
       },
       "bin": {
         "zuban": "pypi:zuban"
