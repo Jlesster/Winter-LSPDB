@@ -4083,12 +4083,6 @@
           "pom.xml"
         ],
         [
-          "build.gradle"
-        ],
-        [
-          "build.gradle.kts"
-        ],
-        [
           "workspace.json"
         ]
       ],
@@ -13397,7 +13391,7 @@
             "files": {
               "kotlin-lsp.tar.gz": "https://download.jetbrains.com/language-server/kotlin-server/{{ version | strip_prefix \"kotlin-lsp/v\" }}/kotlin-server-{{ version | strip_prefix \"kotlin-lsp/v\" }}-aarch64.tar.gz"
             },
-            "bin": "kotlin-server-{{{ version | strip_prefix \"kotlin-lsp/v\" }}/bin/intellij-server"
+            "bin": "kotlin-server-{{ version | strip_prefix \"kotlin-lsp/v\" }}/bin/intellij-server"
           },
           {
             "target": "win_x64",
